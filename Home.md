@@ -7,8 +7,12 @@
   - [ ] Sectigo SSL/TLS
 - UIs
   - [ ] Progressive Web App / Single Page Application
+    - [ ] User privacy first
     - [ ] User data is only processed and stored on client-side
-    - [ ] Works offline    
+    - [ ] Connects only to the host that serves the app
+    - [ ] No statistics / metrics / cookies
+    - [ ] Works offline after initial page load
+    - [ ] Deployable to every HTTP server   
 - UI is available in
   - [ ] English
   - [ ] German  
