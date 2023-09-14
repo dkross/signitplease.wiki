@@ -10,3 +10,8 @@
   - [ ] German
 - [ ] User data is only processed and stored on client-side
 - [ ] Works offline
+
+### Details
+- .NET 8.0
+- NuGet Packages
+  - [BouncyCastle.Cryptography](https://www.nuget.org/packages/BouncyCastle.Cryptography)
