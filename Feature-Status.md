@@ -1,4 +1,3 @@
-### Feature Status
 - CSR types to support
   - [ ] S/MIME 
   - [ ] Server
