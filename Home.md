@@ -11,7 +11,8 @@
 - [ ] User data is only processed and stored on client-side
 - [ ] Works offline
 
-### Implementation Details
-- .NET 8.0
+### Implementation
+- [.NET SDK 8.0.100-rc.1](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+- Blazor WebAssembly Single Page Application
 - NuGet Packages
-  - [BouncyCastle.Cryptography](https://www.nuget.org/packages/BouncyCastle.Cryptography)
+  - [BouncyCastle.Cryptography 2.2.1](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
