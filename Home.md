@@ -32,8 +32,10 @@
   - [Sectigo SSL/TLS CSR](https://www.sectigo.com/knowledge-base/detail/CSR-Generation-for-NGINX-OpenSSL/kA01N000000bsPR)
 - Miscellaneous
   - [Blazored - A collection of components and libraries for Blazor](https://github.com/Blazored)
-  - [Tailwind CSS Homepage](https://tailwindcss.com)
-  - [Tailwind CSS Repository](https://github.com/tailwindlabs/tailwindcss)
-  - [Video: Blazor with Tailwind CSS](https://www.youtube.com/watch?v=hhsYomkjC8E)
+  - Tailwind CSS
+    - [Homepage](https://tailwindcss.com)
+    - [Repository](https://github.com/tailwindlabs/tailwindcss)
+  - Blazor with Tailwind CSS by [@chrissainty](https://github.com/chrissainty)
+    - [Video](https://www.youtube.com/watch?v=hhsYomkjC8E)
     - [Blog post](https://chrissainty.com/adding-tailwind-css-v3-to-a-blazor-app/)
     - [Repository](https://github.com/chrissainty/BlazorTailwindNDCOslo2021)
