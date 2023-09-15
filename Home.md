@@ -22,10 +22,14 @@
 - [.NET SDK 7.0.401 - September 12 2023](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 
 #### Core Library - The Reusable Parts
+- Based on dotnet's "Class Library" template
+  - ```dotnet new classlib --framework net7.0 --name DKrOSS.SignItPlease --output src/Core```
 - NuGet Packages
   - [BouncyCastle.Cryptography 2.2.1 - April 21 2023](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
 
-#### Progressive Web App     
+#### Web App
+- Based on dotnet's "Blazor WebAssembly App" template
+  - ```dotnet new blazorwasm --framework net7.0 --pwa --use-program-main --name DKrOSS.SignItPlease.WebApp --output src/WebApp```
 - Preferences are stored in browser's LocalStorage
 - NuGet Packages
   - [Blazored.LocalStorage 4.4.0 - August 14 2023](https://www.nuget.org/packages/Blazored.LocalStorage/4.4.0)
