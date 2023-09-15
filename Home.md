@@ -35,6 +35,5 @@
   - [Tailwind CSS Homepage](https://tailwindcss.com)
   - [Tailwind CSS Repository](https://github.com/tailwindlabs/tailwindcss)
   - [Video: Blazor with Tailwind CSS](https://www.youtube.com/watch?v=hhsYomkjC8E)
-  - [Adding Tailwind CSS v3 to a Blazor app](https://chrissainty.com/adding-tailwind-css-v3-to-a-blazor-app/)
-  
- 
+    - [Blog post](https://chrissainty.com/adding-tailwind-css-v3-to-a-blazor-app/)
+    - [Repository](https://github.com/chrissainty/BlazorTailwindNDCOslo2021)
