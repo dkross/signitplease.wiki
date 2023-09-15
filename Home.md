@@ -18,14 +18,17 @@
   - [ ] German  
 
 ### Implementation Details
-- Modular Architecture
-  - Reusable core library for CSR generation
-  - Native UIs for any .NET supported platform possible
+#### Framework
 - [.NET SDK 7.0.401 - September 12 2023](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+
+#### Core Library - The Reusable Parts
 - NuGet Packages
   - [BouncyCastle.Cryptography 2.2.1 - April 21 2023](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
-- Progressive Web App
-  - Preferences are stored in browser's LocalStorage
+
+#### Progressive Web App     
+- Preferences are stored in browser's LocalStorage
+- NuGet Packages
+  - [Blazored.LocalStorage 4.4.0 - August 14 2023](https://www.nuget.org/packages/Blazored.LocalStorage/4.4.0)
 
 ### References / External Documentation
 - CSRs
