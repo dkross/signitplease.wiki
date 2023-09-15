@@ -21,9 +21,9 @@
 - Modular Architecture
   - Reusable core library for CSR generation
   - Native UIs for any .NET supported platform possible
-- [.NET SDK 8.0.100-rc.1](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+- [.NET SDK 8.0.100-rc.1.23463.5 - September 14 2023](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 - NuGet Packages
-  - [BouncyCastle.Cryptography 2.2.1](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
+  - [BouncyCastle.Cryptography 2.2.1 - April 21 2023](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
 
 ### References / External Documentation
 - CSRs
