@@ -26,6 +26,15 @@
   - [BouncyCastle.Cryptography 2.2.1](https://www.nuget.org/packages/BouncyCastle.Cryptography/2.2.1)
 
 ### References / External Documentation
-- [Microsoft CSR Example](https://learn.microsoft.com/en-us/universal-print/hardware/universal-print-oem-certificate-signing-request)
-- [Sectigo S/MIME CSR](https://www.sectigo.com/knowledge-base/detail/Certificate-Signing-Request-CSR-generation-for-S-MIME-certificates-enrolled-using-REST-API/kA03l00000117IP)
-- [Sectigo SSL/TLS CSR](https://www.sectigo.com/knowledge-base/detail/CSR-Generation-for-NGINX-OpenSSL/kA01N000000bsPR)
+- CSRs
+  - [Microsoft CSR Example](https://learn.microsoft.com/en-us/universal-print/hardware/universal-print-oem-certificate-signing-request)
+  - [Sectigo S/MIME CSR](https://www.sectigo.com/knowledge-base/detail/Certificate-Signing-Request-CSR-generation-for-S-MIME-certificates-enrolled-using-REST-API/kA03l00000117IP)
+  - [Sectigo SSL/TLS CSR](https://www.sectigo.com/knowledge-base/detail/CSR-Generation-for-NGINX-OpenSSL/kA01N000000bsPR)
+- Miscellaneous
+  - [Blazored - A collection of components and libraries for Blazor](https://github.com/Blazored)
+  - [Tailwind CSS Homepage](https://tailwindcss.com)
+  - [Tailwind CSS Repository](https://github.com/tailwindlabs/tailwindcss)
+  - [Video: Blazor with Tailwind CSS](https://www.youtube.com/watch?v=hhsYomkjC8E)
+  - [Adding Tailwind CSS v3 to a Blazor app](https://chrissainty.com/adding-tailwind-css-v3-to-a-blazor-app/)
+  
+ 
