@@ -18,8 +18,14 @@
   - [ ] German  
 
 ### Implementation Details
-#### Framework
+#### Required Framework
 - [.NET SDK 7.0.401 - September 12 2023](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+
+#### Required Tools
+- [unbom - Mass remove UTF-8 BOM markers from text files](https://github.com/ssg/unbom)
+  - Removes the annoying BOMs from scaffolded dotnet projects/files
+  - Installation: ```dotnet tool install --global unbom```
+  - Usage (executed in this repo's base directory): ```unbom ./ --recurse --nobackup``` 
 
 #### Core Library - The Reusable Parts
 - Based on dotnet's "Class Library" template
